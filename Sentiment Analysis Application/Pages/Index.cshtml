@@ -1,0 +1,14 @@
+﻿@page
+@model IndexModel
+
+<h2>AI Sentiment Analysis System</h2>
+
+<form method="post">
+    <input type="text" asp-for="InputText" style="width:300px" placeholder="Enter text..." />
+    <button type="submit">Analyze</button>
+</form>
+
+@if (Model.Result != null)
+{
+    <h3>Result: @Model.Result</h3>
+}
